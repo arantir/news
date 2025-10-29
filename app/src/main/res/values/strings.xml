@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My News App</string>
+    <string name="google_news">Google News</string>
+    <string name="bbc_news">BBC News</string>
+    <string name="lenta_news">Lenta.ru</string>
+    <string name="tech_crunch">TechCrunch</string>
+    <string name="associated_press">Associated Press</string>
+    <string name="ria_news">РИА Новости</string>
+    <string name="tass_news">ТАСС Новости</string>
+    <string name="exit">Выход</string>
+    <string name="news_source_format">Новости от %s</string>
+    <string name="back">Назад</string>
+</resources>

@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "G:\\maul ad\\androidPrj\\news\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_news_source.xml.flat",
+        "source": "G:\\maul ad\\androidPrj\\news\\app\\src\\main\\res\\layout\\activity_news_source.xml"
+    },
+    {
+        "merged": "G:\\maul ad\\androidPrj\\news\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_news_detail.xml.flat",
+        "source": "G:\\maul ad\\androidPrj\\news\\app\\src\\main\\res\\layout\\activity_news_detail.xml"
+    },
+    {
+        "merged": "G:\\maul ad\\androidPrj\\news\\app\\build\\intermediates\\res\\merged\\debug\\layout_activity_main.xml.flat",
+        "source": "G:\\maul ad\\androidPrj\\news\\app\\src\\main\\res\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "G:\\maul ad\\androidPrj\\news\\app\\build\\intermediates\\res\\merged\\debug\\layout_item_news.xml.flat",
+        "source": "G:\\maul ad\\androidPrj\\news\\app\\src\\main\\res\\layout\\item_news.xml"
+    }
+]

@@ -1,0 +1,69 @@
+Проблема в методе loadFullTextFromTASSPage - неправильно используется фильтр. Вот исправленная версия:
+
+G:\maul ad\androidPrj\news\app\src\main\java\com\example\myapp\NewsSourceActivity.kt
+
+Замените метод loadFullTextFromTASSPage:
+
+```kotlin
+private fun loadFullTextFromTASSPage(url: String): String {
+    return try {
+        val doc = Jsoup.connect(url)
+            .timeout(10000)
+            .userAgent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
+            .get()
+        
+        // Основные селекторы для контента ТАСС
+        val contentSelectors = listOf(
+            ".text-block", 
+            ".news-text",
+            ".article-content",
+            ".content",
+            "[class*=\"text\"]",
+            "[class*=\"content\"]",
+            ".news-block",
+            ".article-body"
+        )
+        
+        for (selector in contentSelectors) {
+            val elements = doc.select(selector)
+            if (elements.isNotEmpty()) {
+                val text = elements.text().trim()
+                if (text.length > 100) {
+                    return text
+                }
+            }
+        }
+        
+        // Альтернативный подход: ищем параграфы с текстом
+        val paragraphs = doc.select("p")
+        val meaningfulText = StringBuilder()
+        
+        for (paragraph in paragraphs) {
+            val text = paragraph.text().trim()
+            if (text.length > 50 && 
+                !text.contains("©") && 
+                !text.contains("ТАСС") &&
+                !text.contains("tass.ru")) {
+                meaningfulText.append(text).append("\n\n")
+            }
+        }
+        
+        if (meaningfulText.isNotEmpty()) {
+            return meaningfulText.toString().trim()
+        }
+        
+        ""
+    } catch (e: Exception) {
+        Log.e("TASSFullText", "Error loading full text from $url", e)
+        ""
+    }
+}
+```
+
+Исправление:
+
+· Убрал неправильный filter с лямбдой
+· Заменил на обычный цикл for
+· Использовал StringBuilder для сборки текста
+
+Теперь код должен компилироваться без ошибок.
