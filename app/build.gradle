@@ -7,7 +7,7 @@ android {
     compileSdk 33
 
     defaultConfig {
-        applicationId "com.example.myapp"
+        applicationId "com.example.mynewsapp"
         minSdk 16
         targetSdk 33
         versionCode 1

@@ -1,4 +1,4 @@
-#Mon Oct 27 15:03:49 YEKT 2025
+#Sat Nov 15 23:56:44 YEKT 2025
 base.0=G\:\\maul ad\\androidPrj\\news\\app\\build\\intermediates\\dex\\debug\\mergeDexDebug\\classes.dex
 path.0=classes.dex
 renamed.0=classes.dex
